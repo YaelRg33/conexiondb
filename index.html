@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>conexion</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Gestión de Usuarios</h1>
+
+        <a href="/obtenerUsuario" class="btn">Obtener Usuarios</a>
+
+        <hr>
+
+        <form action="/agregarUsuario" method="post">
+            <div class="form-group">
+                <input type="text" name="nombre" placeholder="Nombre de Usuario" required>
+            </div>
+            <input type="submit" value="Agregar Usuario" class="btn">
+        </form>
+
+        <form action="/borrarUsuario" method="post">
+            <div class="form-group">
+                <input type="text" name="id" placeholder="Nombre de usuarior" required>
+            </div>
+            <input type="submit" value="Borrar Usuario" class="btn">
+        </form>
+
+        <form action="/editarUsuario" method="post">
+            <div class="form-group">
+                <input type="text" name="nombre" placeholder="Nombre anterior de usuario" required>
+            </div>
+             <div class="form-group">
+                <input type="text" name="nuevoNombre" placeholder="Nuevo nombre" required>
+            </div>
+            <input type="submit" value="Editar Usuario" class="btn">
+        </form>
+        <p>Garcia Ramirez Angel Yael 5IV9</p>
+    </div>
+
+</body>
+</html>
