@@ -5,10 +5,10 @@ const req = require("express/lib/request")
 const res = require("express/lib/response")
 var app=express()
 var con=mysql.createConnection({
-    host:'localhost',
-    user:'root',
-    password:'n0m3l0',
-    database:'panaderia'
+    host:'snupi.bullnodes.com',
+    user:'snupibullnodes_conexdb',
+    password:'Corredor_18',
+    database:'snupibullnodes_conexdb'
 })
 con.connect();
 
